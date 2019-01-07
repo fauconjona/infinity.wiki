@@ -138,7 +138,12 @@ addObjectiveCollect Identifier { action, range, params }
 * Identifier: objective identifier
 * action: can be: 'auto', 'timer', 'capture' 
 * range: Distance from the objective pos to collect
-* params: infos wip
+* params: 
+    * `auto`: no params
+    * `timer`: time in secondes
+    * `capture`: 
+        * `count`: count needed to capture
+        * `countPerPlayer`: how many count per player per secondes 
 
 example:
 ```lua
@@ -256,8 +261,8 @@ Set a game config
 setGameConfig Config { value }
 ```
 
-* Config: docs WIP
-* value: docs WIP
+* Config: [configs](https://github.com/fauconjona/infinity/wiki/Game-configs)
+* value: [configs](https://github.com/fauconjona/infinity/wiki/Game-configs)
 
 example:
 ```lua
@@ -272,8 +277,8 @@ addTeamRule Identifier { name, value }
 ```
 
 * Identifier: team identifier
-* name: docs WIP
-* value (optional): docs WIP
+* name: [configs](https://github.com/fauconjona/infinity/wiki/Game-configs)
+* value (optional): [configs](https://github.com/fauconjona/infinity/wiki/Game-configs)
 
 example:
 ```lua
