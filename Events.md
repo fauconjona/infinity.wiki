@@ -35,3 +35,25 @@ Triggered when a team or a player have a specified score
 
 params:
 * `value`: amount of score
+
+## kill
+
+Triggered when a player kill someone
+
+## killed
+
+Triggered when a player is killed
+
+## killFriend
+
+Triggered when a player is killed by a team mate
+
+## allTeamDead
+
+Triggered when all team dead
+
+## holding
+
+Triggered every secondes when a team hold a area objective
+
+##
