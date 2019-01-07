@@ -19,7 +19,7 @@ And add the map file with `map`:
 map 'map.lua'
 ```
 
-## Map file
+# Map file
 
 This map contain all config of a party, everything is structured in the same way
 
@@ -35,7 +35,7 @@ example:
 addTeam 'police' { name = 'Police', minPlayer = 1, maxPlayer = 16 }
 ```
 
-# addLobby
+## addLobby
 Set the lobby, needed on every map
 
 ```lua
@@ -52,7 +52,7 @@ example:
 addLobby 'mp_m_freemode_01' { x = -802.311, y = 175.056, z = 72.8446 }
 ```
 
-# addTeam
+## addTeam
 Add a team, you need min 1 Team, but there's no limit. So, you can have 500 Teams if you want.
 
 ```lua
@@ -69,7 +69,7 @@ example:
 addTeam 'police' { name = 'Police', minPlayer = 1, maxPlayer = 16 }
 ```
 
-# addTeamHeadQuarter
+## addTeamHeadQuarter
 Add a HQ for the specified team, only a lobby before the party
 
 ```lua
@@ -87,7 +87,7 @@ example:
 addTeamHeadQuarter 'police' { x = -970.25, y = -3002.77, z = 13.95, radius = 5.0 }
 ```
 
-# addTeamSpawn
+## addTeamSpawn
 Add a spawn for the specified team
 
 ```lua
@@ -105,7 +105,7 @@ example:
 addTeamSpawn 'police' { x = 446.12, y = -1020.91, z = 28.5, radius = 5.0 }
 ```
 
-# addObjective 
+## addObjective 
 Add an objective
 
 ```lua
@@ -128,7 +128,7 @@ example:
 addObjective 'bank' { x = 255.59, y = 224.6, z = 100.88, heading = 252.2, type = 'object', model = "prop_anim_cash_pile_02", showBlip = true }
 ```
 
-# addObjectiveCollect
+## addObjectiveCollect
 Specified how to collect the objective
 
 ```lua
@@ -145,7 +145,7 @@ example:
 addObjectiveCollect 'bank' { action = 'timer', range = 1.5, params = { time = 60 } }
 ```
 
-# addObjectiveMarker 
+## addObjectiveMarker 
 Add marker for the objective
 
 ```lua
@@ -162,7 +162,7 @@ example:
 addObjectiveMarker 'bank' { type = 1, scale = 3.0, color = { red = 0, green = 0, blue = 200 } }
 ```
 
-# addObjectiveDestination
+## addObjectiveDestination
 Add a destination for the objective
 
 ```lua
@@ -180,7 +180,7 @@ example:
 addObjectiveDestination 'robbers' { objective = "bank", x = 3628.71, y = 3758.22, z = 27.4  }
 ```
 
-# addObjectiveDestinationMarker
+## addObjectiveDestinationMarker
 Add a marker for objective destinations
 
 ```lua
@@ -197,7 +197,7 @@ example:
 addObjectiveDestinationMarker 'bank' { type = 1, scale = 6.0, color = { red = 0, green = 150, blue = 0 } }
 ```
 
-# addObjectiveEvent
+## addObjectiveEvent
 Add an event for objective
 
 ```lua
@@ -215,7 +215,7 @@ example:
 addObjectiveEvent 'bank' { on = 'collect', trigger = 'win', target = 'police' }
 ```
 
-# addTeamEvent
+## addTeamEvent
 Add an event for team
 
 ```lua
@@ -232,7 +232,7 @@ example:
 addTeamEvent 'police' { on = 'allTeamDead', trigger = 'lose' }
 ```
 
-# addEvent
+## addEvent
 Add a global event
 
 ```lua
@@ -249,7 +249,7 @@ example:
 addEvent 'any' { on = "partyStarted", trigger = 'createVehicle', params = { model = 'Police3', pos = { x = 435.37, y = -1015.37, z = 28.76, heading = 80 } }  }
 ```
 
-# setGameConfig
+## setGameConfig
 Set a game config
 
 ```lua
@@ -264,7 +264,7 @@ example:
 setGameConfig 'minPlayer' { value = 2 }
 ```
 
-# addTeamRule
+## addTeamRule
 Set a game config for a team
 
 ```lua
