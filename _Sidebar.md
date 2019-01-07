@@ -43,3 +43,4 @@
 * [setWanted](https://github.com/fauconjona/infinity/wiki/Events#setWanted)
 * [displayMessage](https://github.com/fauconjona/infinity/wiki/Events#displayMessage)
 * [notification](https://github.com/fauconjona/infinity/wiki/Events#notification)
+# [Game Config](https://github.com/fauconjona/infinity/wiki/Game-configs)
