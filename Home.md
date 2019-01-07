@@ -51,3 +51,39 @@ example:
 ```lua
 addTeam 'police' { name = 'Police', minPlayer = 1, maxPlayer = 16 }
 ```
+
+# addTeamHeadQuarter
+Add a HQ for the specified team, only a lobby before the party
+
+```lua
+addTeamHeadQuarter Identifier { x, y, z, radius }
+```
+
+* Identifier: team identifier
+* x: pos X
+* y: pos Y
+* z: pos Z
+* radius: Area around the pos to spawn
+
+example:
+```lua
+addTeamHeadQuarter 'police' { x = -970.25, y = -3002.77, z = 13.95, radius = 5.0 }
+```
+
+# addTeamSpawn
+Add a spawn for the specified team
+
+```lua
+addTeamSpawn Identifier { x, y, z, radius }
+```
+
+* Identifier: team identifier
+* x: pos X
+* y: pos Y
+* z: pos Z
+* radius: Area around the pos to spawn
+
+example:
+```lua
+addTeamSpawn 'police' { x = 446.12, y = -1020.91, z = 28.5, radius = 5.0 }
+```
