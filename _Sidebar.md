@@ -1,3 +1,4 @@
+## [Events](https://github.com/fauconjona/infinity/wiki/Events#Events)
 ## [On](https://github.com/fauconjona/infinity/wiki/Events#On)
 * [partyStarted](https://github.com/fauconjona/infinity/wiki/Events#partyStarted)
 * [collect](https://github.com/fauconjona/infinity/wiki/Events#collect)
