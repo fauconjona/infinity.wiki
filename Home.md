@@ -140,7 +140,8 @@ addObjectiveCollect Identifier { action, range, params }
 * range: Distance from the objective pos to collect
 * params: 
     * `auto`: no params
-    * `timer`: time in secondes
+    * `timer`: 
+        * `time`: time in secondes
     * `capture`: 
         * `count`: count needed to capture
         * `countPerPlayer`: how many count per player per secondes 
