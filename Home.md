@@ -104,7 +104,7 @@ addObjective Identifier { x, y, z, heading, type, model, showBlip, disabled, tea
 * model: Object/vehicle/ped model
 * showBlip: show blip or not
 * disabled (optional): disabled the objective (can be enable with an event)
-* team (optional): can create the objective only for a team, default: null 
+* team (optional): can create the objective only for a team, default: `null`
 
 example:
 ```lua
@@ -143,4 +143,91 @@ addObjectiveMarker Identifier { type, scale , color = { red, green, blue } }
 example:
 ```lua
 addObjectiveMarker 'bank' { type = 1, scale = 3.0, color = { red = 0, green = 0, blue = 200 } }
+```
+
+# addObjectiveDestination
+Add a destination for the objective
+
+```lua
+addObjectiveDestination Identifier { objective, x, y, z }
+```
+
+* Identifier: team identifier
+* objective: objective identfier
+* x: pos X
+* y: pos Y
+* z: pos Z
+
+example:
+```lua
+addObjectiveDestination 'robbers' { objective = "bank", x = 3628.71, y = 3758.22, z = 27.4  }
+```
+
+# addObjectiveDestinationMarker
+Add a marker for objective destinations
+
+```lua
+addObjectiveDestinationMarker Identifer { type, scale, color = { red, green, blue } }
+```
+
+* Identifier: objective identifier
+* type: marker type 
+* scale: marker scale
+* color: RGB color
+
+example:
+```lua
+addObjectiveDestinationMarker 'bank' { type = 1, scale = 6.0, color = { red = 0, green = 150, blue = 0 } }
+```
+
+# addObjectiveEvent
+Add an event for objective
+
+```lua
+addObjectiveEvent Identifier { on, trigger, target }
+```
+
+* Identifier: objective identifier
+* on: docs WIP
+* trigger: docs WIP
+* target: docs WIP
+* params: docs WIP
+
+example:
+```lua
+addObjectiveEvent 'bank' { on = 'collect', trigger = 'win', target = 'police' }
+```
+
+# addTeamEvent
+Add an event for team
+
+```lua
+addTeamEvent Identifier { on, trigger }
+```
+
+* Identifier: team identifier
+* on: docs WIP
+* trigger: docs WIP
+* params: docs WIP
+
+example:
+```lua
+addTeamEvent 'police' { on = 'allTeamDead', trigger = 'lose' }
+```
+
+# addEvent
+Add a global event
+
+```lua
+addEvent Target { on, trigger, params }
+```
+
+* Target: docs WIP
+* on: docs WIP
+* trigger: docs WIP
+* params: docs WIP
+
+example:
+```lua
+addEvent 'any' { on = "partyStarted", trigger = 'createVehicle', params = { model = 'Police3', pos = { x = 435.37, y = -1015.37, z = 28.76, heading = 80 } }  }
 ```
