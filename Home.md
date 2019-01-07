@@ -35,6 +35,23 @@ example:
 addTeam 'police' { name = 'Police', minPlayer = 1, maxPlayer = 16 }
 ```
 
+# addLobby
+Set the lobby, needed on every map
+
+```lua
+addLobby Model { x, y, z }
+```
+
+* Model: lobby model, default: 'mp_m_freemode_01'
+* x: pos X
+* y: pos Y
+* z: pos Z
+
+example:
+```lua
+addLobby 'mp_m_freemode_01' { x = -802.311, y = 175.056, z = 72.8446 }
+```
+
 # addTeam
 Add a team, you need min 1 Team, but there's no limit. So, you can have 500 Teams if you want.
 
@@ -230,4 +247,35 @@ addEvent Target { on, trigger, params }
 example:
 ```lua
 addEvent 'any' { on = "partyStarted", trigger = 'createVehicle', params = { model = 'Police3', pos = { x = 435.37, y = -1015.37, z = 28.76, heading = 80 } }  }
+```
+
+# setGameConfig
+Set a game config
+
+```lua
+setGameConfig Config { value }
+```
+
+* Config: docs WIP
+* value: docs WIP
+
+example:
+```lua
+setGameConfig 'minPlayer' { value = 2 }
+```
+
+# addTeamRule
+Set a game config for a team
+
+```lua
+addTeamRule Identifier { name, value }
+```
+
+* Identifier: team identifier
+* name: docs WIP
+* value (optional): docs WIP
+
+example:
+```lua
+addTeamRule 'police' { name = 'disableWanted' }
 ```
