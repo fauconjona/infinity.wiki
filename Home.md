@@ -89,10 +89,10 @@ addTeamSpawn 'police' { x = 446.12, y = -1020.91, z = 28.5, radius = 5.0 }
 ```
 
 # addObjective 
-Add a spawn for the specified team
+Add an objective
 
 ```lua
-addObjective Identifier { x, y, z, heading, type, model, showBlip }
+addObjective Identifier { x, y, z, heading, type, model, showBlip, disabled, team}
 ```
 
 * Identifier: unique identifier for the objective
@@ -103,6 +103,8 @@ addObjective Identifier { x, y, z, heading, type, model, showBlip }
 * type: Objective type, can be 'object', 'vehicle', 'area', 'ped'
 * model: Object/vehicle/ped model
 * showBlip: show blip or not
+* disabled (optional): disabled the objective (can be enable with an event)
+* team (optional): can create the objective only for a team, default: null 
 
 example:
 ```lua
@@ -110,7 +112,7 @@ addObjective 'bank' { x = 255.59, y = 224.6, z = 100.88, heading = 252.2, type =
 ```
 
 # addObjectiveCollect
-Add a spawn for the specified team
+Specified how to collect the objective
 
 ```lua
 addObjectiveCollect Identifier { action, range, params }
@@ -127,7 +129,7 @@ addObjectiveCollect 'bank' { action = 'timer', range = 1.5, params = { time = 60
 ```
 
 # addObjectiveMarker 
-Add a spawn for the specified team
+Add marker for the objective
 
 ```lua
 addObjectiveMarker Identifier { type, scale , color = { red, green, blue } }
