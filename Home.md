@@ -125,3 +125,20 @@ example:
 ```lua
 addObjectiveCollect 'bank' { action = 'timer', range = 1.5, params = { time = 60 } }
 ```
+
+# addObjectiveMarker 
+Add a spawn for the specified team
+
+```lua
+addObjectiveMarker Identifier { type, scale , color = { red, green, blue } }
+```
+
+* Identifier: objective identifier
+* type: marker type 
+* scale: marker scale
+* color: RGB color
+
+example:
+```lua
+addObjectiveMarker 'bank' { type = 1, scale = 3.0, color = { red = 0, green = 0, blue = 200 } }
+```
