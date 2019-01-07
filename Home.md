@@ -87,3 +87,24 @@ example:
 ```lua
 addTeamSpawn 'police' { x = 446.12, y = -1020.91, z = 28.5, radius = 5.0 }
 ```
+
+# addObjective 
+Add a spawn for the specified team
+
+```lua
+addObjective Identifier { x, y, z, heading, type, model, showBlip }
+```
+
+* Identifier: unique identifier for the objective
+* x: pos X
+* y: pos Y
+* z: pos Z
+* heading: heading for the spawned object/vehicle/ped
+* type: Objective type, can be 'object', 'vehicle', 'area', 'ped'
+* model: Object/vehicle/ped model
+* showBlip: show blip or not
+
+example:
+```lua
+addObjective 'bank' { x = 255.59, y = 224.6, z = 100.88, heading = 252.2, type = 'object', model = "prop_anim_cash_pile_02", showBlip = true }
+```
