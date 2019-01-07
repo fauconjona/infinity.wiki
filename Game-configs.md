@@ -39,3 +39,7 @@ Set specific time
 ## noTeam
 
 Disable teams, used for ffa, you need 1 team in all case
+
+## visibleOnMap
+
+Display the team on the map
