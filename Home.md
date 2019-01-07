@@ -205,10 +205,10 @@ addObjectiveEvent Identifier { on, trigger, target }
 ```
 
 * Identifier: objective identifier
-* on: docs WIP
-* trigger: docs WIP
-* target: docs WIP
-* params: docs WIP
+* on: [On](https://github.com/fauconjona/infinity/wiki/Events#On)
+* trigger: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
+* target: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
+* params: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
 
 example:
 ```lua
@@ -223,9 +223,9 @@ addTeamEvent Identifier { on, trigger }
 ```
 
 * Identifier: team identifier
-* on: docs WIP
-* trigger: docs WIP
-* params: docs WIP
+* on: [On](https://github.com/fauconjona/infinity/wiki/Events#On)
+* trigger: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
+* params: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
 
 example:
 ```lua
@@ -239,10 +239,10 @@ Add a global event
 addEvent Target { on, trigger, params }
 ```
 
-* Target: docs WIP
-* on: docs WIP
-* trigger: docs WIP
-* params: docs WIP
+* Target: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
+* on: [On](https://github.com/fauconjona/infinity/wiki/Events#On)
+* trigger: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
+* params: [Trigger](https://github.com/fauconjona/infinity/wiki/Events#Trigger)
 
 example:
 ```lua
