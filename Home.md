@@ -108,3 +108,20 @@ example:
 ```lua
 addObjective 'bank' { x = 255.59, y = 224.6, z = 100.88, heading = 252.2, type = 'object', model = "prop_anim_cash_pile_02", showBlip = true }
 ```
+
+# addObjectiveCollect
+Add a spawn for the specified team
+
+```lua
+addObjectiveCollect Identifier { action, range, params }
+```
+
+* Identifier: objective identifier
+* action: can be: 'auto', 'timer', 'capture' 
+* range: Distance from the objective pos to collect
+* params: infos wip
+
+example:
+```lua
+addObjectiveCollect 'bank' { action = 'timer', range = 1.5, params = { time = 60 } }
+```
