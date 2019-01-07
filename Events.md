@@ -180,3 +180,24 @@ params:
 ## displayMessage
 
 Display a message on top of screen, usally used to give objective information
+
+possible targets:
+* Team Identifier
+* player
+* any
+
+params:
+* `text`: text to display
+* `time`: display duration
+
+## notification
+
+Send a notification
+
+possible targets:
+* Team Identifier
+* player 
+* any
+
+params:
+* `text`: text to notify
